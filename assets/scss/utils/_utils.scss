@@ -1,0 +1,175 @@
+.h1{
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+}
+.h4{
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+}
+.h5{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+}
+.h6{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+}
+.r-h5{
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+}
+.r-h6{
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+}
+.body2{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0;
+}
+.body1{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0;
+}
+.display2{
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+}
+@media(max-width:576px){
+    .h4-sm{
+        font-size: 28px;
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: 0.64px;  
+    }
+    .h6-sm{
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: 0.64px;        
+    }
+    .body2-sm{
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1.5;
+        letter-spacing: 0;
+    }
+    .body1-sm{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.5;
+        letter-spacing: 0;
+    }
+}
+
+//文字顏色
+
+.text-gray-900{
+    color:$gray-900;
+}
+.text-gray-700{
+    color:$gray-700;
+}
+.text-gray-600{
+    color:$gray-600;
+}
+.text-gray-500{
+    color:$gray-500;
+}
+.text-white{
+    color:#fff;
+}
+
+//文字對齊
+.text-align-right{
+    text-align: right;
+}
+.text-align-center{
+    text-align: center;
+}
+
+//背景顏色
+.bg-gray-900{
+    background-color: $gray-900;
+}
+
+//space
+.my-80{
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+.mt-40{
+    margin-top: 40px;
+}
+.mb-40{
+    margin-bottom: 40px;
+}
+.mb-60{
+    margin-bottom: 60px;
+}
+.p-40{
+    padding: 40px 40px;
+}
+.px-40{
+    padding-right: 40px;
+    padding-left: 40px;
+}
+.py-12{
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+.py-80{
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.ps-12{
+    padding-left: 12px;
+}
+.pe-12{
+    padding-right: 12px;
+}
+.pb-40{
+    padding-bottom: 40px;
+}
+@media(max-width:676px){
+    .pb-sm-24{
+        padding-bottom: 24px;
+    }
+    .mb-sm-24{
+        margin-bottom: 24px;
+    }
+    .py-sm-40{
+       padding: 40px 0px;
+    }
+}
+
+//格線
+.over-flow-x-auto{
+    overflow-x:auto;
+}
+@media(max-width:767px){
+    .flex-md-nowrap{
+        flex-wrap: nowrap;
+    }
+}
+@media(max-width:767px){
+	.over-flow-x-md-auto{
+		overflow-x: auto;
+	}
+}

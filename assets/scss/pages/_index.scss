@@ -1,0 +1,393 @@
+.title{
+  text-align: center;
+  background-color: $gray-900;
+}
+.slogan-text{
+  border-bottom: 2px solid $gray-900;
+}
+.bi-arrow-up-right-circle{
+  font-size: 24px;
+  padding: 12px;
+}
+.slogan-link{
+  padding: 12px 0px;
+  display: flex;
+  align-items: center;
+}
+.title-picture{
+  height: 760px;
+  background-position: bottom;
+  object-fit:cover;
+
+}
+.carousel-item{
+  position: relative;
+}
+.title-text{
+  padding: 24px;
+  position:absolute;
+  left: calc(50% - 658px);
+  top:230px;
+}
+@media(max-width:960px){
+  .title-picture{
+    max-height: 600px;
+    object-fit: cover;
+  }
+  .title-text{
+    padding: 12px;
+    min-width: 351px;
+    left:0;
+    top:330px;
+  }
+}
+
+//section各部份的共用樣式
+.section-title{
+  padding-bottom: 16px;
+  max-width: 360px;
+  border-bottom: 2px solid $gray-900;
+}
+.section-sm-title{
+  text-align: center;
+  margin: 0 auto;
+  padding-bottom: 16px;
+  max-width: 200px;
+  border-bottom: 2px solid $gray-900;
+}
+.buy-link{
+  min-width: 160px;
+}
+.product{
+  position: relative;
+}
+.product-text{
+  position: absolute;
+  padding: 16px;
+  background-color: $gray-900;
+  border-bottom-left-radius: 8px;
+  color: $white;
+  right:0px;
+}
+.bi-heart{
+  font-size: 24px;
+  text-align: center;
+}
+.product-icon{
+  color:$white;
+  padding: 6px 12px;
+  position: absolute;
+  background-color: #212529;
+  background:rgba(0,0,0,0.5);  //背景透色,不影響文字顏色
+  border-radius: 100px;
+  right:16px;
+  top:248px;
+}
+.product-img{
+  min-width:306px;
+  height:312px;
+  object-fit:cover;
+  border-top-left-radius:40px;
+}
+@media(max-width:1190px){
+  .section-title{
+    margin-bottom: 24px;
+    max-width: 203px;
+    margin: 0 auto;
+  }
+  .product-md-row{
+    margin-right: -12px;
+    margin-left: -12px;
+  }
+  .product-md-col{
+    min-width: 282px;
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+  .product-img{
+    min-width:258px;
+    max-height: 280px;
+    object-fit:cover;
+  }
+  .product-icon{
+    top:216px;
+  }
+}
+//匠心手作系列
+.handmade{
+  margin-right: 24px;
+  position: relative;
+  max-width: 526px;
+}
+.handmade-img{
+  border: 4px solid $white;
+  position: absolute;
+  min-width: 320px;
+  max-height: 360px;
+  object-fit: cover;
+  z-index: 1;
+}
+.cup-img{
+  border: 4px solid $white;
+  position: absolute;
+  max-width:260px;
+  min-height:280px;
+  object-fit: cover;
+  z-index: 0;
+  left: 266px;
+  top:126px;
+}
+@media(max-width:767px){
+  .handmade{
+    max-width: 351px;
+    min-height: 506px;
+    margin-right: 0;
+  }
+  .cup-img{
+    left:91px;
+    top:226px;
+  }
+}
+
+.handmade-text{
+  max-width: 746px;
+}
+.handmade-more{
+  display: flex;
+  justify-content: space-between;
+  max-width: 280px;
+  border-bottom: 1px solid $gray-500;
+}
+@media(max-width:767px){
+  .handmade-text{
+    min-width: 351px;
+  }
+}
+
+//生活美學系列
+.beauty-title{
+  margin-left: 306px;
+  padding-bottom: 16px;
+  max-width: 360px;
+  border-bottom: 2px solid $gray-900;
+}
+.beauty-more{
+  padding-bottom: 16px;
+  border-bottom: 1px solid $gray-500;
+  max-width: 280px;
+  margin-left: 386px;
+}
+.beauty{
+  position: relative;
+}
+.cloth-img{
+  border: 4px solid $white;
+  position:absolute;
+  max-width: 260px;
+  min-height: 280px;
+  object-fit: cover;
+  right:266px;
+  top:0px;
+  z-index: 1;
+}
+.candle-img{
+  border: 4px solid $white;
+  position: absolute;
+  max-width: 320px;
+  min-height: 360px;
+  object-fit: cover;
+  right: 0px;
+  top: 17px;
+  z-index: 2;
+}
+@media(max-width:767px){
+  .beauty{
+    max-width: 351px;
+    min-height: 506px;
+  }
+  .cloth-img{
+    right: 91px;
+  }
+  .candle-img{
+    top:146px;
+    left:31px;
+  }
+  .beauty-more{
+    margin-left: 71px;
+  }
+}
+
+//banner 中間區域
+.banner-middle{
+  background-color: $gray-600;
+}
+.banner{
+  position: relative;
+}
+.dot-img{
+  position: absolute;
+  max-width: 160px;
+  max-height: 136px;
+  object-fit: cover;
+  top:0;
+  left:88px;
+}
+.wave-img{
+  position: absolute;
+  top:1200px;
+  right:0px;
+}
+.banner-title{
+  position: relative;
+  margin-bottom: 60px;
+}
+.banner-title::after{
+  content: "";
+  position: absolute;
+  left: 0px;
+  bottom: 0;
+  width: 28%;
+  height: 3px;
+  background-color:$white;
+  
+}
+.banner-1{
+  min-width: 746px;
+  max-height: 617px;
+  object-fit: cover;
+  border-top-left-radius: 40px;
+}
+.man{
+  padding-bottom: 24px;
+  border-bottom: 1px solid $gray-500;
+}
+.banner-art-area{
+  position:relative;
+}
+.banner-artist{
+  max-width: 636px;
+  background-color: $white;
+  position: absolute;
+  top:144px;
+  left:660px;
+}
+.banner-group-area{
+  position: relative;
+}
+.group-img-man{
+  max-width: 100%;
+}
+.banner-group-text{
+  width: 100%;
+  max-height: 100%;
+  position: absolute;
+  background-color: $white;
+  background: linear-gradient(to bottom, transparent 0%, $white 20%);
+  padding: 16px 16px;
+  top:224px;
+}
+@media(max-width:767px){
+  .banner-title{
+    text-align: center;
+  }
+  .banner-title::after{
+    width: 57%;
+    left:75px;
+  }
+  .group-img-man{
+    min-width: 351px;
+    margin-bottom: 24px;
+  }
+  .banner-group-text{
+    top:80%;
+  }
+
+}
+
+//怦然心動的居家佈置魔法
+.row{
+  margin-left: -20px;
+  margin-right: -20px;
+}
+.col-md-6{
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.magic-title{
+  padding-bottom: 16px;
+  position: relative;
+}
+.magic-title::after{
+  content: "";
+  position: absolute;
+  left: 0px;
+  bottom: 0;
+  width: 79%;
+  height: 3px;
+  background-color:$gray-900;
+}
+.magic-area{
+  position: relative;
+}
+.magic-img{
+  border-top-left-radius: 40px;
+  min-width: 628px;
+  max-height: 418px;
+  object-fit: cover;
+}
+.magic-img-indoor{
+  border-top-left-radius: 40px;
+  min-width: 628px;
+  min-height: 418px;
+  object-fit: cover;
+}
+.date{
+  position: absolute;
+  background-color: $gray-800;
+  color: $white;
+  border-bottom-left-radius: 8px;
+  left:432px;
+}
+.magic-text{
+  max-width: 596px;
+  min-height: 145px;
+}
+.read-link{
+  border-bottom: 1px solid $gray-500;
+}
+
+
+@media(max-width:767px){
+  .magic-title{
+    text-align: center;
+  }
+  .magic-title::after{
+    width: 57%;
+    left:75px;
+  }
+  .row{
+    margin-left: -12px;
+    margin-right: -12px;
+  }
+  .col-md-6{
+  padding-left: 12px;
+  padding-right: 12px;
+}
+  .date{
+    left: 201px;
+  }
+  .magic-img{
+    min-width: 351px;
+    max-height: 219px;
+    object-fit: cover;
+  }
+  .magic-img-indoor{
+  min-width: 351px;
+  min-height: 219px;
+  object-fit: cover;
+}
+  .magic-text{
+    max-width: 351px;
+    min-height: 84px;
+  }
+}
